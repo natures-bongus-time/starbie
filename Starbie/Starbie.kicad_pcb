@@ -2508,7 +2508,7 @@
 			(at -0.124998 -10.250001 225)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "4235e1d5-7509-448e-9913-3c169bfa9376")
+			(uuid "ad191be1-6b39-4eec-a6b5-ba1e5267a93a")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -2520,7 +2520,7 @@
 			(at 0 0 225)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "bafbcea8-8650-4336-b758-35337eb94a9f")
+			(uuid "5218cb86-3538-45e0-a44d-57a0503c5a64")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -2533,7 +2533,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a96ff6a-88e6-4021-a30c-cadf085fc91b")
+			(uuid "8dbae701-2046-4133-a4ed-243b7b2eaad5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2545,7 +2545,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a2ae398-8976-4594-adcc-10d7831ad2ee")
+			(uuid "39bd65f1-b874-4abc-829f-9db6f32cfe3d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3446,8 +3446,8 @@
 	)
 	(gr_poly
 		(pts
-			(xy 88 56) (xy 117.5 61.5) (xy 146 60) (xy 150.5 70.5) (xy 167.5 85) (xy 168 132.5) (xy 117 184.5)
-			(xy 63.5 128.5) (xy 54 76) (xy 57.5 58)
+			(xy 85.427706 56) (xy 114.927706 61.5) (xy 143.427706 60) (xy 147.927706 70.5) (xy 164.927706 85)
+			(xy 165.427706 132.5) (xy 115.387686 181.150838) (xy 59.870976 124.114899) (xy 51.427706 76) (xy 54.927706 58)
 		)
 		(stroke
 			(width 0.05)

@@ -39,16 +39,19 @@
 - the switches,
 - the sensors
 - and the screen
-![Screenshot 2026-10-05 173320](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/cbc898c643c99b72c4df39a36ffff46ff27c90f26676cffa0e5cfe4526bf69bc.png)
+![Screenshot 2026-10-05 173320](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/cbc898c643c99b72c4df39a36ffff46ff27c90f26676cffa0e5cfe4526bf69bc.png)
 
-![Screenshot 2026-10-05 173331](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/98ed0e99f8f27b6d8f2006d85cbf3e51489377c084ffc58a344f331dffef9c55.png)
+![Screenshot 2026-10-05 173331](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/98ed0e99f8f27b6d8f2006d85cbf3e51489377c084ffc58a344f331dffef9c55.png)
 
-![Screenshot 2026-10-05 173320](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/cbc898c643c99b72c4df39a36ffff46ff27c90f26676cffa0e5cfe4526bf69bc.png)
+![Screenshot 2026-10-05 173320](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/cbc898c643c99b72c4df39a36ffff46ff27c90f26676cffa0e5cfe4526bf69bc.png)
 ##  what was hard:
  - i struggled with setting up kicad and getting the libraries to work.
-- the schematic took a surprising amount of time to figure out
+- This was mostly because I downloaded the wrong version of kicad and didn't find a resource on setting up libraries at first.
+- the schematic took a surprising amount of time to figure out because I had never done anything like it before.
 ## what I learned:
- - I'm still not quite sure about  what each thing i'm doingmeans, but I feel like I'm making progress.
+ - I'm still not quite sure about  what each thing i'm doing means, but I feel like I'm making progress.
+# TLDR
+I set up kicad and the libraries, and I built the schematic
 
 ### 2026-10-05 – # Routing!!!!
 
@@ -56,19 +59,22 @@
 
 # Routing!!!!
 ## what I did:
-I routed everything
+- I routed the pcb
+- I learned more about how kicad works and how layers work when routing.
 ## challenges/mistakes
- I put it mostly on the back of the board so... i guess we'll see if it works on two different layers. I also had trouble understanding how to route at all, but I get it now so I can do it in the future.
+ - I put it mostly on the back of the board at first.
+ - I was worried that it might not work on two different layers, but I looked it up and it does.
+- I also had trouble understanding how to route at all, but I understand it much better now so I can do it well in the future.
 ## what I learned
 - how to route
-- not to route it all on the same layer
-- to be careful with space when routing
+- not to route it all on the same layer because you'll end up cutting other things that you need off
+- to be careful with space when routing so you are able to route everything and not get stuck without a way to connect things.
 
-![icon_1_image_x16](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/694873a039b03cd65fd0afdc56ae6901f2049db7ca6ea131113098e076717e7a.png)
+![icon_1_image_x16](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/694873a039b03cd65fd0afdc56ae6901f2049db7ca6ea131113098e076717e7a.png)
 
-![icon_1_image_x16](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/694873a039b03cd65fd0afdc56ae6901f2049db7ca6ea131113098e076717e7a.png)
+![icon_1_image_x16](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/694873a039b03cd65fd0afdc56ae6901f2049db7ca6ea131113098e076717e7a.png)
 
-![1](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/d387b3af597f3d00ada913decbaa43c9edb19d5ef0fdbcdd778404cf5623d770.png)
+![1](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/d387b3af597f3d00ada913decbaa43c9edb19d5ef0fdbcdd778404cf5623d770.png)
 
 ### 2026-10-06 – # Routing again!!!
 
@@ -76,17 +82,20 @@ I routed everything
 
 # Routing again!!!
 ## what I did:
-- I re routed everything because I though tI made a mistake
--  I added cartoon stars to the image converter as background art because thought it would look good,
-![10736](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/141e604145fc1323edca629eb337947be7a015a2aadf4bc5b09c8f9484814090.png)
+- I had to route the entire board again
+- That was because I thought I made a mistake, so I wanted to try again and maybe also get practice routing in.
+-  I also added cartoon stars to the pcb using the image converter as background art because thought it would look good
+![10736](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/141e604145fc1323edca629eb337947be7a015a2aadf4bc5b09c8f9484814090.png)
 
-![10737](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/d1b9bc0619c702daea570e2f763c4ce6526913c0e3f88d1eb88bfa9221ed2c4f.png)
+![10737](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/d1b9bc0619c702daea570e2f763c4ce6526913c0e3f88d1eb88bfa9221ed2c4f.png)
 ## challenges/mistakes
-- I'm not sure I actually should have rerouted everything
-- I don't know that the art looks good
+- I'm not sure I actually should have rerouted everything, because it might have been correct the first time, and it was probably unnecessary
+- I don't know that the art looks good, it might make it look too cluttered.
 ## what I learned
 - to check before redoing something to see if it actually needs redoing
 - to think more carefully about design choices
+# TLDR
+I undid my routing and tried again and added some art.
 
 ### 2026-10-07 – # short Arduino session
 
@@ -95,9 +104,15 @@ I routed everything
 # short Arduino session
 ## what I did:
 I got Arduino running and did a little bit of the firmware
-![Screenshot 2026-10-07 201721](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/f478c62367c6be35a6efe99642eaa193d801440ffee8a8bec22525015a794bfb.png)![Screenshot 2026-10-07 201728](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/81fd40dba230d661b75e6a6c930eda3a078c607c530436a23f9fc410c6a72bae.png)
+![Screenshot 2026-10-07 201721](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/f478c62367c6be35a6efe99642eaa193d801440ffee8a8bec22525015a794bfb.png)![Screenshot 2026-10-07 201728](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/81fd40dba230d661b75e6a6c930eda3a078c607c530436a23f9fc410c6a72bae.png)
 ## challenges:
-I struggled to get arduino working but I finally did although I'm not sure if I did it right because the thing may  have wanted me to have the board itself and I don't
+- I struggled to get arduino working
+- this was because I installed it wrong and the libraries were wrong.
+- I finally did it after uninstalling and starting from scratch.
+## worries
+ -I'm not sure if I installed it right because the firmware may  have needed me to have the microcontroller itself and I don't have it yet, but it's possible I just don't need to export the code until I do have the parts, and I can  just start coding
+# TLDR
+after some difficulty, I installed arduino ide and started on the firmware.
 
 ### 2026-10-08 – # pixel art and firmware!
 
@@ -106,16 +121,19 @@ I struggled to get arduino working but I finally did although I'm not sure if I 
 # pixel art and firmware!
 ## what I did:
 - spent a long time on the pixel art
-- messed up converting the image because I forgot that there wouldn't be color so I put something in every pixel which ended up showing up as all pixels being on, or just a square
-- eventually got it working and removed some clutter
+- messed up converting the image because I forgot that there wouldn't be color so I put something in every pixel which ended up showing up as all pixels being on, or just a square, which meant that all the bits in the code were set to zero.
+- When I figured out why all the bits in the code were zero, and that that wasn't what was supposed to happen, I erased all the extra pixels, and was able to have it look right.
 - started thinking about animations for  high and low temperatures and humidity.
 
-![Screenshot 2026-10-08 132746](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/43c74f621e4e71b8a4e8b0592d58f4362a3dd6fb89f3fc6224ef48a80287e2ae.png)
+![Screenshot 2026-10-08 132746](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/43c74f621e4e71b8a4e8b0592d58f4362a3dd6fb89f3fc6224ef48a80287e2ae.png)
 
-![Screenshot 2026-10-08 132711](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/a27efc7e675eec8376de3f3d2a0d0662226924e301b80f23971611ac971806a7.png)
+![Screenshot 2026-10-08 132711](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/a27efc7e675eec8376de3f3d2a0d0662226924e301b80f23971611ac971806a7.png)
 
 ## ideas for the future:
-adding something like a game?
+I might try to add a game, but I'm not quite sure how to do that so I'd have to figure that out.
+
+# TLDR
+after some trial and error, I figured out how to do the art for this project.
 
 ### 2026-10-08 – # firmware!
 
@@ -123,19 +141,24 @@ adding something like a game?
 
 # firmware!
 # what I did:
-- I added the ability to make the pet run longer by making the amount of laps have a variable that is added to when you hit button one, and reset when it finishes all the laps.
+- I added the ability to make the pet run longer
+- I did this by making the amount of laps have a variable, ExtraRunLaps that is added to when it senses tha t you hit button one, and that variable resets when it finishes all the laps. I'm not sure that that feature works, but I'm pretty sure that I did it correctly.
 
-![Screenshot 2026-10-08 173905](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/4106db23a6b67e0a2194771cb6ec713ca4b7171eb9fc6bf67b8e2367a3606e5c.png)
+![Screenshot 2026-10-08 173905](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/4106db23a6b67e0a2194771cb6ec713ca4b7171eb9fc6bf67b8e2367a3606e5c.png)
 
-![Screenshot 2026-10-08 173856](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/8700d7e553b8760dd285bdd40fda8a7535198af8a3f275a05d633a317249e925.png)
+![Screenshot 2026-10-08 173856](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/8700d7e553b8760dd285bdd40fda8a7535198af8a3f275a05d633a317249e925.png)
 ## challenges:
-- wasn't able to add keyboard support or anything unfortunately.
+- wasn't able to add keyboard support or anything unfortunately. I'm going to have to try next session, and find footprints and parts for a usb port.
 ## future ideas
 I am still going to have the pet sweat in high heat or humidity and shiver in the cold.
+# TLDR
+I made the pet able to for as long as you want it to
 
 ### 2026-10-08 – Work session
 
 **0.45h**
+
+Work session
 
 [Timelapse](https://lookout.hackclub.com/api/media/114be964-4682-47a6-8d2d-29c1326f8c64/video.mp4)
 
@@ -143,11 +166,15 @@ I am still going to have the pet sweat in high heat or humidity and shiver in th
 
 **0.87h**
 
+Work session
+
 [Timelapse](https://lookout.hackclub.com/api/media/909f7104-27c5-4340-b5ce-1ae48f40abcb/video.mp4)
 
 ### 2026-10-10 – Work session
 
 **0.68h**
+
+Work session
 
 [Timelapse](https://lookout.hackclub.com/api/media/a47fbf54-8495-4993-8545-570edf8d542a/video.mp4)
 
@@ -159,16 +186,19 @@ I am still going to have the pet sweat in high heat or humidity and shiver in th
 
 # aesthetics!
 ## what I did:
-- Figured out how to change the color and made it pink.
--  changed some of the art and layers.
-- each art thing is now marked with :3 or a variant because I thought it would be fun. ![Screenshot 2026-10-10 122838](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/026ed863f08931c4f2eef77658bd0d05d297bda6919666874a861b0717d5a914.png)
+- Figured out how to change the color by going into the layers and made it pink.
+- I couldn't figure out how to get the 3d view to update the colors, but  [this forum](https://forum.kicad.info/t/solved-how-to-change-boards-colors-in-kicad-9-0/60099) really helped
+-  I updated some of the art and layers because some of it wasn't on the right layer, so I had to change the layer so it would show up, but it's fixed now.
+- each art thing is now marked with :3 or a variant because I thought it would be fun. ![Screenshot 2026-10-10 122838](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/026ed863f08931c4f2eef77658bd0d05d297bda6919666874a861b0717d5a914.png)
 
-![Screenshot 2026-10-10 122846](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/55781e490e70731e1280da343e3264b09b9722f3777ea9edcb445aa02565681e.png)
+![Screenshot 2026-10-10 122846](https://halflife.hackclub-assets.com/sessions/askGPe8EYSiHWzHqcUjTHwDH3ZciI3zQ/55781e490e70731e1280da343e3264b09b9722f3777ea9edcb445aa02565681e.png)
 # finished?!?!??
 I finally finished I think, just one more session to export everything correctly
 
 ### 2026-10-10 – Work session
 
 **0.27h**
+
+Work session
 
 [Timelapse](https://lookout.hackclub.com/api/media/8adae0a8-484f-4f5b-ba30-8feef86f2c8c/video.mp4)
